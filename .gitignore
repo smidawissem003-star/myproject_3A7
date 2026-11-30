@@ -1,0 +1,25 @@
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Bases de données locales
+*.sqlite3
+*.db
+
+# Variables d'environnement et secrets
+.env
+
+# Fichiers générés par Django
+staticfiles/
+media/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
